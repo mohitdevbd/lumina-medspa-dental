@@ -1,5 +1,7 @@
 # Lumina Aesthetics & Cosmetic Dental — High-Ticket Medical Clinic Site
 
+[**Visit live website ↗**](https://lumina-medspa-dental.vercel.app)
+
 Luxury cosmetic dentistry, med spa, dermatology, and facial plastics web application built with **Next.js (App Router)**, **TypeScript**, and **Tailwind CSS**.
 
 ## Key Features
